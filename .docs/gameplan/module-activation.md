@@ -1,6 +1,6 @@
 # Module Activation Report
 
-- Preset: **Standard** (ASM-001; default selection rule — user did not name a preset; OQ-003)
+- Preset: **Standard** (ASM-001; confirmed by user 2026-12-18 — DEC-016)
 - Classification summary (axes): puzzle (primary) + adventure/narrative · level session grouped by chapter · 4 chapters of handcrafted rooms · **2.5D** · side-scrolling side view with cinematic transitions · stylised, atmospheric, glow-led · hybrid 3D-rendered characters on layered 2D stage · rotate/drag/aim/move interaction · character-led linear cinematic narrative · layered complexity · mobile landscape first + desktop secondary (ASM-002) · premium one-off (ASM-003) · small scale · Standard preset
 - Experience Hypothesis: "For curious puzzle-adventure players aged 13+ who enjoy atmospheric worlds and satisfying insight, Laser Escape delivers the feeling of being a lightkeeper who restores a forgotten world by using light to reveal its past, through aiming, splitting and redirecting beams at mirrors, splitters, shadows and memory-anchored objects, and succeeds if, in a prototype playtest with 5 target players, at least 4 of 5 understand each of the first two rooms unaided, at least 4 of 5 can explain unprompted that the revealed past was the tool that solved the puzzle, at least 4 of 5 want the next room, median enjoyment ≥ 4/5 and median fairness ≥ 4/5, with zero crashes or P0 blockers."
 - Active module count: **18** / NOT APPLICABLE count: **5** / BLOCKED count: **0**
@@ -36,7 +36,7 @@ Status definitions: `ACTIVE`, `OPTIONAL`, `NOT APPLICABLE`, `BLOCKED`.
 Notes:
 - Every conditional module has a status and a reason; no module is silently omitted.
 - Multiplayer / networking / social: **not requested** in the brief; no network module exists in this skill and none is designed in this package.
-- `BLOCKED`: none at Gate 1. Open items that could change activation: OQ-002 (business model → Monetization and live ops), OQ-001 (platform → Technical architecture and UI budgets), OQ-010 (collapsing-world hazards → Mechanics fail states).
+- `BLOCKED`: none at Gate 1 or Gate 3. The user confirmed all assumed defaults on 2026-12-18 (DEC-016): premium one-off, mobile + desktop, untimed no-fail rooms — activation (18 ACTIVE / 5 N/A) stands. If the business model or platform changes later, re-run routing (Monetization and live ops / Retention would activate for ads or IAP; UI budgets and technical plan for a different platform).
 - Every `NOT APPLICABLE` reason above is copied into `deliverable-manifest.md` and `GAME-DESIGN.md`.
 
 ## Gate 2–3 update (2026-12-18)

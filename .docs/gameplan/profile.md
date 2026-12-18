@@ -9,7 +9,7 @@ Profile version: 1.0 (Gate 1) · Date: 2026-12-18
 - Source material / reference: User brief "Laser Escape — The Last Lightkeeper" (FACT-USER, 2026-12-18). No other source material supplied.
 - Repository: `WaterWheelSite/laser-escape` (private, created 2026-12-18; DEC-003). No pre-existing repo for this game was found in the organization (51 repos checked, FACT-PROJECT).
 - Profile version: 1.0
-- Status: in design (Gate 1 profile complete; Gate 3 design complete 2026-12-18; prototype build pending — OQ-012)
+- Status: design signed off (Gate 1 profile complete; Gate 3 design complete 2026-12-18; user confirmed defaults — DEC-016; prototype build pending — OQ-012)
 
 ## Experience
 
@@ -55,7 +55,7 @@ Profile version: 1.0 (Gate 1) · Date: 2026-12-18
 | Input | touch; mouse + keyboard; gamepad optional later | ASM-002 |
 | Business model | premium one-off purchase; no ads, no IAP, no live ops | ASM-003 (OQ-002) |
 | Production scale | small (small team, ~24 rooms) | ASM-005, ASM-014 |
-| Preset (Prototype / Standard / Full) | **Standard** | ASM-001 (OQ-003) |
+| Preset (Prototype / Standard / Full) | **Standard** | ASM-001; confirmed by user 2026-12-18 (DEC-016) |
 
 ## Audience and constraints
 - Intended audience / age band: 13+ teen and adult puzzle-adventure players; content family-safe, reading age 11+ (ASM-004; OQ-008). Not designed for young children in this package.

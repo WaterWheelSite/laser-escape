@@ -2,10 +2,10 @@
 
 - Game slug: `laser-escape`
 - Output root (absolute): `C:\Work\Game-dev\.docs\gameplan\`
-- Preset: **Standard** (ASM-001; confirm OQ-003)
+- Preset: **Standard** (ASM-001; confirmed by user 2026-12-18 — DEC-016)
 - Repository: `https://github.com/WaterWheelSite/laser-escape` (private) — local repo root `C:\Work\Game-dev`
 - Mode: checkpointed (not one-go mode; the user did not ask for one-go)
-- Last updated: 2026-12-18 (Gate 2–6 processing complete in one turn after user "Continue")
+- Last updated: 2026-12-18 (Gate 2–6 complete; user confirmed all assumed defaults — DEC-016)
 
 ## Gate checklist
 
@@ -24,7 +24,7 @@
 
 ## Next action
 
-Package delivered through **Checkpoint 2 (Design complete)** with the Checkpoint 3 assessment (Gate 4 `HOLD`, Gate 6 `HOLD`). The user should review the design package and the open questions (especially OQ-001 platform, OQ-002 business model, OQ-003 preset confirmation, OQ-004 controls); the next concrete build action is the **2-day greybox prototype + 5-player Round 1 playtest** (OQ-012) to convert Gate 4 from `HOLD`.
+Design baseline is **signed off**: the user confirmed all assumed defaults on 2026-12-18 ("Keep defaults", DEC-016) — Standard preset, mobile landscape + desktop, premium one-off, hybrid controls, 24 rooms, binary final choice, no-fail untimed rooms, fresh cast, English-only no-VO, 13+, hybrid art. OQ-001..OQ-011 are resolved; only **OQ-012** (prototype test results) remains open. Next concrete action: build the **2-day greybox prototype (P1/P2) and run the Round 1 5-player playtest** per `test-notes.md` §5 to convert Gate 4 from `HOLD`; then M2 vertical slice.
 
 ## Module activation summary
 
@@ -37,10 +37,10 @@ Package delivered through **Checkpoint 2 (Design complete)** with the Checkpoint
 | Register | Count |
 |---|---|
 | REQ | 26 (all Confirmed at design; build verification `HOLD`) |
-| ASM | 15 open (`ASM-001`..`ASM-015`) |
-| OQ | 12 open (`OQ-001`..`OQ-012`) |
-| DEC | 15 recorded (`DEC-001`..`DEC-015`) |
-| RSK | 14 open with mitigations active (`RSK-001`..`RSK-014`) |
+| ASM | 15 total — all **Confirmed by user 2026-12-18** (DEC-016) |
+| OQ | 12 total — 11 resolved (`OQ-001`..`OQ-011`, DEC-016); **1 open** (`OQ-012` prototype test results) |
+| DEC | 16 recorded (`DEC-001`..`DEC-016`) |
+| RSK | 13 open with mitigations active; 1 closed (`RSK-011` closed by DEC-016) |
 | POL | 10 checked (`POL-001`..`POL-010`, next review 2027-03-18 / submission day) |
 | ETH | 34 rows, all PASS (design), 0 open FIX; build verification pending |
 | TC | 114 specified, 0 executed (no build yet) |

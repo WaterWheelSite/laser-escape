@@ -8,8 +8,8 @@
 | Slug | `laser-escape` |
 | Repository | `https://github.com/WaterWheelSite/laser-escape` (private, branch `main`) |
 | Output root | `C:\Work\Game-dev\.docs\gameplan\` |
-| Preset | **Standard** (ASM-001; default rule, unconfirmed — OQ-003) |
-| Package version | 1.0.0 (Gate 1 + Gate 2 + Gate 3 + Gate 5 complete; Gate 4/6 `HOLD` with honest evidence status) |
+| Preset | **Standard** (ASM-001; confirmed by user 2026-12-18 — DEC-016) |
+| Package version | 1.0.1 (Gate 1 + Gate 2 + Gate 3 + Gate 5 complete; design baseline signed off 2026-12-18 — user confirmed defaults, DEC-016; Gate 4/6 `HOLD` with honest evidence status) |
 | Date | 2026-12-18 |
 | Mode | Checkpointed — Checkpoint 1 (earlier turn), Checkpoint 2 reached this turn; Checkpoint 3 assessment included (`HOLD`) |
 | Source material | User brief "Laser Escape — The Last Lightkeeper" (FACT-USER) |
@@ -323,16 +323,16 @@ Contrast 4.5:1 / 3:1 verified per token; colour-blind simulation + "High-distinc
 ### 17.1 Requirements (`registers/requirements.md`, 26)
 `REQ-001` deterministic beams · `REQ-002` redirect via mirrors/walls/towers/rail · `REQ-003` prism split 3 channels + codes · `REQ-004` receivers & simultaneous activation · `REQ-005` shadow reveals seals · `REQ-006` memory anchor past state usable · `REQ-007` towers/rail/tune/mechanisms · `REQ-008` untimed no-fail, free undo/reset/restart · `REQ-009` 4 chapters sequential unlock · `REQ-010` every room story role · `REQ-011` Ch3 frequencies (Violet echo, gates) · `REQ-012` teach before test · `REQ-013` free truthful hints · `REQ-014` Memory Archive · `REQ-015` story beats + final decision · `REQ-016` colour never sole signal · `REQ-017` photosensitivity + reduced motion · `REQ-018` sound-off complete + captions · `REQ-019` save/resume/corruption fallback · `REQ-020` no ads/IAP/purchase prompts/paid randomness · `REQ-021` consent-gated PII-free analytics · `REQ-022` performance budgets · `REQ-023` anchors pass-through · `REQ-024` safe-revert · `REQ-025` final decision fairness · `REQ-026` room validation/solver/8 samples. All P0 except REQ-011/013/014 (P1). All **Confirmed** at design.
 
-### 17.2 Assumptions (`registers/assumptions.md`, 15, all Open)
+### 17.2 Assumptions (`registers/assumptions.md`, 15, all Confirmed by user 2026-12-18 — DEC-016)
 ASM-001 Standard preset · ASM-002 mobile landscape + desktop · ASM-003 premium one-off · ASM-004 audience 13+ · ASM-005 4×6 = 24 rooms · ASM-006 session 10–20 min · ASM-007 untimed no-fail · ASM-008 deterministic grid optics · ASM-009 three colour channels + shape codes · ASM-010 hybrid control · ASM-011 binary final choice, two epilogues · ASM-012 no VO, subtitle-first · ASM-013 English-only launch · ASM-014 small team 12–16 weeks · ASM-015 hybrid 3D-on-2D stage.
 
-### 17.3 Decisions (`registers/decision-log.md`, 15)
-DEC-001 Standard preset · DEC-002 output root · DEC-003 repo created `WaterWheelSite/laser-escape` · DEC-004 title/slug · DEC-005 classification axes · DEC-006 optics model (grid, mirror maps, prism rule, pass-through anchors, Blocker-only shadows, settle loop ≤ 8, loop guard 400) · DEC-007 safe-revert · DEC-008 no score/stars/currency, free 3-tier hints, auto-assist 120 s · DEC-009 consent-gated 25-event analytics · DEC-010 art budgets (158 IDs/160 files, 137 ANM, 60 SFX/75 files, 14 MUS, 7 HAP) · DEC-011 fonts Marcellus + Nunito Sans OFL · DEC-012 English only, no VO · DEC-013 Gate 2 reuse outcome · DEC-014 Gate 4 `HOLD` · DEC-015 Gate 6 `HOLD`.
+### 17.3 Decisions (`registers/decision-log.md`, 16)
+DEC-001 Standard preset · DEC-002 output root · DEC-003 repo created `WaterWheelSite/laser-escape` · DEC-004 title/slug · DEC-005 classification axes · DEC-006 optics model (grid, mirror maps, prism rule, pass-through anchors, Blocker-only shadows, settle loop ≤ 8, loop guard 400) · DEC-007 safe-revert · DEC-008 no score/stars/currency, free 3-tier hints, auto-assist 120 s · DEC-009 consent-gated 25-event analytics · DEC-010 art budgets (158 IDs/160 files, 137 ANM, 60 SFX/75 files, 14 MUS, 7 HAP) · DEC-011 fonts Marcellus + Nunito Sans OFL · DEC-012 English only, no VO · DEC-013 Gate 2 reuse outcome · DEC-014 Gate 4 `HOLD` · DEC-015 Gate 6 `HOLD` · DEC-016 user confirmed all assumed defaults ("Keep defaults"; resolves OQ-001..011, closes RSK-011).
 
-### 17.4 Open questions (`registers/open-questions.md`, 12, all Open)
+### 17.4 Open questions (`registers/open-questions.md`, 12: `OQ-001`..`OQ-011` resolved by DEC-016; `OQ-012` open)
 OQ-001 platform targets/orientation/min device · OQ-002 business model · OQ-003 preset confirmation · OQ-004 control model · OQ-005 Chapter 4 decision structure · OQ-006 content size/production constraints · OQ-007 art approach · OQ-008 target age band · OQ-009 launch languages/VO · OQ-010 collapsing-world hazard vs no-fail · OQ-011 existing cast/story canon · **OQ-012 prototype test results (Gate 4 HOLD)**.
 
-### 17.5 Risks (`registers/risk-register.md`, 14, open with mitigations active)
+### 17.5 Risks (`registers/risk-register.md`, 14: 13 open with mitigations active, `RSK-011` closed by DEC-016)
 RSK-001 memory twist cutscene-only (Med/High) · RSK-002 stacked optics unreadable (Med/High) · RSK-003 2.5D depth ambiguity (Med/High) · RSK-004 24 rooms + variants exceed capacity (High/Med) · RSK-005 solver edge cases (Med/High) · RSK-006 glow VFX perf budgets (Med/Med) · RSK-007 photosensitivity (Med/High) · RSK-008 colour-blind confusion (High/High) · RSK-009 past-state art cost (Med/High) · RSK-010 story without VO (Med/Med) · RSK-011 wrong platform/business assumption (Low/Med) · RSK-012 solvability regressions (Med/Med) · RSK-013 third-party licence/IP (Low/High) · RSK-014 title collision (Low/Low).
 
 ### 17.6 Policy (`registers/policy-register.md`, 10)
@@ -385,7 +385,7 @@ Ethics audit: 34 rows `ETH-001`..`ETH-034`, all PASS (design), 0 open FIX. Analy
 
 ### 20.3 Open items summary
 
-- **ASM 15 open** (owner: user confirmation where OQ exists; others validated in Gate 4 playtest). **OQ 12 open** (owner: user for OQ-001..011; user/team for OQ-012). **POL 10 checked** (re-verify on submission day; owner producer/legal reviewer). **DEC 15 recorded** (owners as logged). **RSK 14 open with mitigations active** (owners as logged; design controls in place, measured validation in prototype/beta).
-- **Next actions:** (1) user answers/accepts OQ-001..OQ-004 before build; (2) build the 2-day greybox prototype and run Round 1 (5 players) → Gate 4 outcome; (3) implement M2 vertical slice; (4) content production with room validation; (5) build QA suite, Round 2, ethics re-audit on build, policy re-verify, trademark search, legal sign-off; (6) store assets/screenshots and submission.
+- **ASM 15 confirmed by user 2026-12-18** (DEC-016; measured starting values still validated in Gate 4 playtest). **OQ: 11 resolved (OQ-001..011, DEC-016), 1 open (OQ-012 prototype test results; owner user/team)**. **POL 10 checked** (re-verify on submission day; owner producer/legal reviewer). **DEC 16 recorded** (owners as logged). **RSK: 13 open with mitigations active, 1 closed (RSK-011)**.
+- **Next actions:** (1) design baseline signed off (done — DEC-016); (2) build the 2-day greybox prototype and run Round 1 (5 players) → Gate 4 outcome (OQ-012); (3) implement M2 vertical slice; (4) content production with room validation; (5) build QA suite, Round 2, ethics re-audit on build, policy re-verify, trademark search, legal sign-off; (6) store assets/screenshots and submission.
 
 **Checkpoint 2 (Design complete) and Checkpoint 3 assessment (result/handoff) delivered. No further "continue" is required unless the user asks for changes.**
