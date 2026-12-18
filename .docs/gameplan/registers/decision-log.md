@@ -1,0 +1,11 @@
+# Decision Log
+
+Conflicts are recorded and resolved per the Conflict Order in `SKILL.md`.
+
+| DEC ID | Date | Decision | Alternatives considered | Evidence | Conflict resolved | Affected IDs | Owner |
+|---|---|---|---|---|---|---|---|
+| DEC-001 | 2026-12-18 | Use the **Standard** preset for this package (default selection rule; unconfirmed by user). | Prototype; Full production | FACT-USER (brief names no preset); `references/classification-and-module-routing.md` §2 default rule | None — default applied | ASM-001, OQ-003, all deliverables | Claude (user to confirm, OQ-003) |
+| DEC-002 | 2026-12-18 | Save the package to the skill default output root `C:\Work\Game-dev\.docs\gameplan\` (absolute path recorded in `PROGRESS.md`). | Ask user for a path; nest under `<game-slug>/` | `SKILL.md` Save location rule; folder held no existing game package (FACT-PROJECT) | None | All files | Claude |
+| DEC-003 | 2026-12-18 | No existing Laser Escape repo found → create **`WaterWheelSite/laser-escape`**, private, default branch `main`, description "Laser Escape — The Last Lightkeeper: story-driven 2.5D light-puzzle adventure — complete Unity game design and build package"; local repo initialised at `C:\Work\Game-dev` with `origin` pointing to it. | Reuse an existing org repo; other name; personal account | User instruction ("if not create a repo ... under waterwheel organization"); FACT-PROJECT (51 org repos listed; none named laser/light/escape/keeper) | None | Repo, DEC-004 | User (authorised) |
+| DEC-004 | 2026-12-18 | Working title **Laser Escape — The Last Lightkeeper**; slug **`laser-escape`**. | Other slugs (`last-lightkeeper`, `laser-escape-last-lightkeeper`) | FACT-USER (brief title) | None | Repo name, folder names, title fields | User (authorised) |
+| DEC-005 | 2026-12-18 | Record classification as separate axes: puzzle (primary) + adventure/narrative; 2.5D; side-scrolling perspective staging with cinematic transitions; stylised hybrid 3D-rendered characters on layered 2.5D stage; character-led linear cinematic narrative; layered complexity. | Collapsing into the single label "2.5D Puzzle Adventure" | FACT-USER (brief); `references/classification-and-module-routing.md` §1 | None | Profile classification, routing | Claude |
