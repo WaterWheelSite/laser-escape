@@ -38,3 +38,8 @@ Notes:
 - Multiplayer / networking / social: **not requested** in the brief; no network module exists in this skill and none is designed in this package.
 - `BLOCKED`: none at Gate 1. Open items that could change activation: OQ-002 (business model → Monetization and live ops), OQ-001 (platform → Technical architecture and UI budgets), OQ-010 (collapsing-world hazards → Mechanics fail states).
 - Every `NOT APPLICABLE` reason above is copied into `deliverable-manifest.md` and `GAME-DESIGN.md`.
+
+## Gate 2–3 update (2026-12-18)
+
+- **Gate 2 reuse audit** (`reuse-register.csv`, 19 rows): no reusable runtime game components or asset library exist in the project or organisation → all game systems/assets are `NEW` (`GAME-*`, `ASSETS-01`); `WaterWheelSite/unity-publishing-pipeline` is adopted later via `CONFIGURE` as build/release tooling (`ORG-PIPE-01`); `WaterWheelSite/game-dev-unity-skills` reused as reference knowledge only (`ORG-SKILLS-01`). No change to module activation.
+- **Gate 3 design complete** for all 18 active modules (Batches A–D) plus mandatory `asset-engine.md`; the 5 NOT APPLICABLE modules remain N/A (no currency, no systemic simulation, no procedural content, premium one-off, no daily loop). Open item that could change activation: `OQ-002` (business model) → Monetization and live ops / Retention.

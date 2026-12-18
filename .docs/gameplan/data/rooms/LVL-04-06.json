@@ -1,0 +1,54 @@
+{
+  "schema_version": "room-schema/1",
+  "id": "LVL-04-06",
+  "chapter": "CH-04",
+  "title_key": "room.LVL-04-06.title",
+  "tier": "Expert",
+  "type": "Finale",
+  "grid": {
+    "cols": 20,
+    "rows": 11,
+    "cells": [
+      "....................",
+      ".T..................",
+      "..M...V.............",
+      "....................",
+      ".MPAa...............",
+      "....................",
+      "....V...............",
+      "..V.................",
+      ".L.............X....",
+      "####################",
+      "####################"
+    ]
+  },
+  "objects": [
+    {"id": "T1", "type": "OBJ-002", "cell": [1, 1], "facing": "E"},
+    {"id": "M1", "type": "OBJ-003", "cell": [1, 4], "state": "/"},
+    {"id": "P1", "type": "OBJ-005", "cell": [2, 4]},
+    {"id": "A1", "type": "OBJ-008", "cell": [3, 4], "channel": "Amber", "links_ps": "PS-04"},
+    {"id": "M2", "type": "OBJ-003", "cell": [2, 2], "state": "\\"},
+    {"id": "V1", "type": "OBJ-006", "cell": [2, 7], "channel": "Cyan"},
+    {"id": "V2", "type": "OBJ-006", "cell": [4, 6], "channel": "Amber"},
+    {"id": "V3", "type": "OBJ-006", "cell": [6, 2], "channel": "Violet"},
+    {"id": "X1", "type": "OBJ-018", "cell": [15, 8]},
+    {"id": "LUX", "type": "OBJ-019", "cell": [1, 8]}
+  ],
+  "links": [{"from": "A1", "to": "PS-04"}],
+  "past_state_sets": [
+    {"id": "PS-04", "kind": "past_mirror", "anchor": "A1", "cells": [[4, 4]], "mirror_state": "\\"}
+  ],
+  "echo_sets": [],
+  "goal": {"required_receivers": ["V1", "V2", "V3"], "required_anchors": [], "required_veil_anchors": []},
+  "solution": [
+    {"target": "T1", "action": "rotate", "to": "S"},
+    {"target": "M1", "action": "rotate", "to": "\\"},
+    {"target": "M2", "action": "rotate", "to": "/"}
+  ],
+  "hint_steps": {"T1": "hint.LVL-04-06.t1", "M1": "hint.LVL-04-06.m1", "M2": "hint.LVL-04-06.m2"},
+  "teaching": {"idea": "The remembered mirror completes the three-colour heart", "prompt_keys": []},
+  "story": {"beat_ids": ["STB-029", "STB-030"]},
+  "music": {"base": "MUS-009", "melody": "MUS-010"},
+  "expected_time_s": 270,
+  "accessibility": {"colour_blind_backup": "shape+pattern+name", "sound_off": "full visual cues", "reduced_motion": "supported"}
+}

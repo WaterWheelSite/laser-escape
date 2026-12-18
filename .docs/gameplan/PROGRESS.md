@@ -5,25 +5,26 @@
 - Preset: **Standard** (ASM-001; confirm OQ-003)
 - Repository: `https://github.com/WaterWheelSite/laser-escape` (private) — local repo root `C:\Work\Game-dev`
 - Mode: checkpointed (not one-go mode; the user did not ask for one-go)
-- Last updated: 2026-12-18 (Gate 1 complete)
+- Last updated: 2026-12-18 (Gate 2–6 processing complete in one turn after user "Continue")
 
 ## Gate checklist
 
 | Gate / batch | Status | Notes |
 |---|---|---|
-| Gate 1 — Understand (Checkpoint 1: Profile) | **Complete — awaiting user "continue"** | `profile.md`, `module-activation.md`, `registers/*` initialised, `deliverable-manifest.md`, `GAME-DESIGN.md` rebuilt |
-| Gate 2 — Reuse audit | Pending | Inspect `WaterWheelSite/game-dev-unity-skills`, `WaterWheelSite/unity-publishing-pipeline` and local project; write `reuse-register.csv` |
-| Gate 3 — Design Batch A — Core play and content | Pending | `mechanics.md`, `reward-map.md`, `ethics-audit.md`, `levels.md`, `narrative.md` |
-| Gate 3 — Design Batch B — Presentation | Pending | `screens-and-ui.md`, `art-assets.md`, `animation-audio.md` |
-| Gate 3 — Design Batch C — Engagement and operations | Pending | `analytics-privacy.md` (Monetization and Retention are N/A under ASM-003; re-check if OQ-002 changes) |
-| Gate 3 — Design Batch D — Technical, quality and release | Pending | `technical-plan.md`, `accessibility-localization.md`, `test-notes.md`, `release-legal.md` |
-| Gate 5 — Production plan and traceability (Checkpoint 2: Design) | Pending | `registers/traceability.csv` (Standard: core requirements); rebuild `GAME-DESIGN.md` |
-| Gate 4 — Prototype result (Checkpoint 3) | Pending | Prototype protocol in `test-notes.md`; outcome `HOLD — awaiting prototype test results` unless real test evidence exists |
-| Gate 6 — Release readiness and final handoff (Checkpoint 3) | Pending | Coverage audit, `asset-engine.md` (mandatory final), final self-check |
+| Gate 1 — Understand (Checkpoint 1: Profile) | **Complete** (earlier turn) | `profile.md`, `module-activation.md`, registers, manifest, `GAME-DESIGN.md` |
+| Gate 2 — Reuse audit | **Complete** | `reuse-register.csv` (19 rows): no reusable game code/assets in org → `NEW` game systems/assets; `ORG-PIPE-01` `CONFIGURE` later; `ORG-SKILLS-01` `REUSE` reference only |
+| Gate 3 — Design Batch A — Core play and content | **Complete** | `mechanics.md`, `reward-map.md`, `ethics-audit.md`, `levels.md` (+ `data/rooms/LVL-01-04.json`, `LVL-04-06.json`), `narrative.md` |
+| Gate 3 — Design Batch B — Presentation | **Complete** | `screens-and-ui.md`, `art-assets.md`, `animation-audio.md` |
+| Gate 3 — Design Batch C — Engagement and operations | **Complete** | `analytics-privacy.md` (Monetization and Retention remain N/A under ASM-003; re-check if OQ-002 changes) |
+| Gate 3 — Design Batch D — Technical, quality and release | **Complete** | `technical-plan.md`, `accessibility-localization.md`, `test-notes.md`, `release-legal.md` |
+| Gate 5 — Production plan and traceability (Checkpoint 2: Design) | **Complete** | `registers/traceability.csv` (156 rows, Standard: core requirements + entity families); `deliverable-manifest.md`, `GAME-DESIGN.md` rebuilt |
+| Mandatory final deliverable | **Complete** | `asset-engine.md`: 269 generated outputs, source-only tables, coverage audit **PASS — zero missing prompts** |
+| Gate 4 — Prototype result (Checkpoint 3) | **HOLD — awaiting prototype test results** | No prototype build or playtest exists; `OQ-012` open; `test-notes.md` §5 |
+| Gate 6 — Release readiness and final handoff (Checkpoint 3) | **HOLD — verification pending** | `test-notes.md` §6; design-stage evidence only |
 
 ## Next action
 
-**Waiting on the user at Checkpoint 1** to reply `"continue"` (which starts Gate 2 → Gate 3 in the same turn). The user may also answer OQ-001, OQ-002 or OQ-003 first to change assumptions before design starts.
+Package delivered through **Checkpoint 2 (Design complete)** with the Checkpoint 3 assessment (Gate 4 `HOLD`, Gate 6 `HOLD`). The user should review the design package and the open questions (especially OQ-001 platform, OQ-002 business model, OQ-003 preset confirmation, OQ-004 controls); the next concrete build action is the **2-day greybox prototype + 5-player Round 1 playtest** (OQ-012) to convert Gate 4 from `HOLD`.
 
 ## Module activation summary
 
@@ -31,28 +32,26 @@
 - NOT APPLICABLE: 5 — progression/economy, simulation, AI/procedural, monetization/live ops, retention
 - BLOCKED: 0
 
-## Open counts
+## Open counts (final)
 
-| Register | Open / total |
+| Register | Count |
 |---|---|
-| ASM | 15 open / 15 total |
-| OQ | 11 open / 11 total |
-| DEC | 5 recorded / 5 total |
-| RSK | 14 open / 14 total |
-| POL | 0 checked / 0 total (rows added in Gate 3 Batch D) |
-| REQ | 22 drafted (Gate 1 skeleton) |
+| REQ | 26 (all Confirmed at design; build verification `HOLD`) |
+| ASM | 15 open (`ASM-001`..`ASM-015`) |
+| OQ | 12 open (`OQ-001`..`OQ-012`) |
+| DEC | 15 recorded (`DEC-001`..`DEC-015`) |
+| RSK | 14 open with mitigations active (`RSK-001`..`RSK-014`) |
+| POL | 10 checked (`POL-001`..`POL-010`, next review 2027-03-18 / submission day) |
+| ETH | 34 rows, all PASS (design), 0 open FIX; build verification pending |
+| TC | 114 specified, 0 executed (no build yet) |
+| DM | 20 (`DM-001`..`DM-020`) |
+| ANL | 25 (`ANL-001`..`ANL-025`) |
+| Traceability | 156 rows (`registers/traceability.csv`) |
 
-## Delivered files so far
+## Delivered files (final)
 
-- `GAME-DESIGN.md`
-- `PROGRESS.md`
-- `profile.md`
-- `module-activation.md`
-- `deliverable-manifest.md`
-- `registers/requirements.md`
-- `registers/id-registry.md`
-- `registers/assumptions.md`
-- `registers/decision-log.md`
-- `registers/open-questions.md`
-- `registers/risk-register.md`
-- `registers/policy-register.md`
+Master & control: `GAME-DESIGN.md`, `PROGRESS.md`, `profile.md`, `module-activation.md`, `deliverable-manifest.md`, `reuse-register.csv`
+Design sections: `mechanics.md`, `reward-map.md`, `ethics-audit.md`, `levels.md`, `narrative.md`, `screens-and-ui.md`, `art-assets.md`, `animation-audio.md`, `analytics-privacy.md`, `technical-plan.md`, `accessibility-localization.md`, `test-notes.md`, `release-legal.md`, `asset-engine.md`
+Data: `data/rooms/LVL-01-04.json`, `data/rooms/LVL-04-06.json`
+Registers: `registers/requirements.md`, `id-registry.md`, `assumptions.md`, `decision-log.md`, `open-questions.md`, `risk-register.md`, `policy-register.md`, `traceability.csv`
+Not created (N/A — reason in manifest): `economy.md`, `simulation.md`, `ai-procedural.md`, `monetization.md`, `retention.md`

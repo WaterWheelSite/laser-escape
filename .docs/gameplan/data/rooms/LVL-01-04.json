@@ -1,0 +1,45 @@
+{
+  "schema_version": "room-schema/1",
+  "id": "LVL-01-04",
+  "chapter": "CH-01",
+  "title_key": "room.LVL-01-04.title",
+  "tier": "Easy",
+  "type": "Story",
+  "grid": {
+    "cols": 20,
+    "rows": 11,
+    "cells": [
+      "....................",
+      "....................",
+      "...E................",
+      "....................",
+      "....................",
+      "....................",
+      "...M........A.......",
+      "....................",
+      ".L...............X..",
+      "########oooo########",
+      "####################"
+    ]
+  },
+  "objects": [
+    {"id": "E1", "type": "OBJ-001", "cell": [3, 2], "facing": "S"},
+    {"id": "M1", "type": "OBJ-003", "cell": [3, 6], "state": "/"},
+    {"id": "A1", "type": "OBJ-008", "cell": [12, 6], "channel": "Any", "links_ps": "PS-01"},
+    {"id": "X1", "type": "OBJ-018", "cell": [17, 8]},
+    {"id": "LUX", "type": "OBJ-019", "cell": [1, 8]}
+  ],
+  "links": [{"from": "A1", "to": "PS-01"}],
+  "past_state_sets": [
+    {"id": "PS-01", "kind": "walkable_bridge", "anchor": "A1", "cells": [[8, 9], [9, 9], [10, 9], [11, 9]]}
+  ],
+  "echo_sets": [],
+  "goal": {"required_receivers": [], "required_anchors": ["A1"], "required_veil_anchors": []},
+  "solution": [{"target": "M1", "action": "rotate", "to": "\\"}],
+  "hint_steps": {"M1": "hint.LVL-01-04.m1"},
+  "teaching": {"idea": "Light restores the past; the restored past is walkable", "prompt_keys": ["tut.LVL-01-04.1"]},
+  "story": {"beat_ids": ["STB-006"]},
+  "music": {"base": "MUS-003", "melody": "MUS-004"},
+  "expected_time_s": 90,
+  "accessibility": {"colour_blind_backup": "shape+pattern+name", "sound_off": "full visual cues", "reduced_motion": "supported"}
+}
